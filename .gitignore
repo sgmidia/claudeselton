@@ -1,0 +1,13 @@
+# Ignorar arquivos grandes e temporários do Claude
+.claude/projects/**/*.jsonl
+.claude/shell-snapshots/
+.claude/**/tool-results/
+.claude/**/subagents/
+.claude/**/*.lock
+.claude/**/node_modules/
+.claude/**/dist/
+.claude/**/build/
+.claude/**/.git/
+.claude/**/package-lock.json
+.claude/**/bun.lock
+.claude/**/yarn.lock

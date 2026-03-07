@@ -1,20 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:github.com)",
-      "WebFetch(domain:raw.githubusercontent.com)",
-      "WebFetch(domain:aitmpl.com)",
-      "Bash(curl -s https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill)",
-      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d.get\\(''message'',''exists''\\), d.get\\(''description'',''''\\), d.get\\(''html_url'',''''\\)\\)\")",
-      "Bash(gh repo view davila7/claude-code-templates)",
-      "Bash(gh repo view nextlevelbuilder/ui-ux-pro-max-skill)",
-      "Bash(node -e \":*)",
-      "Bash(gh repo view anthropics/skills)",
-      "Bash(git --version)",
-      "Bash(git clone https://github.com/anthropics/skills.git \"C:/Users/Selton/.claude/plugins/marketplaces/anthropic-agent-skills\")",
-      "Bash(git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git \"C:/Users/Selton/.claude/plugins/marketplaces/ui-ux-pro-max-skill\")",
-      "Bash(claude plugins)",
-      "Bash(python3 -c \":*)"
+      "Bash(cmd.exe /c \"winget --version\")",
+      "Bash(powershell.exe -Command \"refreshenv; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' --version\")",
+      "Bash(powershell.exe -Command \"Set-Location ''C:\\\\Users\\\\Selton\\\\twitter-carousel''; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' install 2>&1\")",
+      "Bash(powershell.exe -Command \"Set-Location ''C:\\\\Users\\\\Selton\\\\twitter-carousel''; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' run dev\")"
     ]
   }
 }
