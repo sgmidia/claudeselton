@@ -6,6 +6,30 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official"
       }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "local",
+        "path": ".claude/plugins/marketplaces/anthropic-agent-skills"
+      }
+    },
+    "my-skills": {
+      "source": {
+        "source": "local",
+        "path": ".claude/plugins/marketplaces/my-skills"
+      }
+    },
+    "davila7-templates": {
+      "source": {
+        "source": "local",
+        "path": ".claude/plugins/marketplaces/davila7-templates"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "local",
+        "path": ".claude/plugins/marketplaces/ui-ux-pro-max-skill"
+      }
     }
   }
 }

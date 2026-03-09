@@ -1,10 +1,5 @@
 {
   "permissions": {
-    "allow": [
-      "Bash(cmd.exe /c \"winget --version\")",
-      "Bash(powershell.exe -Command \"refreshenv; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' --version\")",
-      "Bash(powershell.exe -Command \"Set-Location ''C:\\\\Users\\\\Selton\\\\twitter-carousel''; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' install 2>&1\")",
-      "Bash(powershell.exe -Command \"Set-Location ''C:\\\\Users\\\\Selton\\\\twitter-carousel''; & ''C:\\\\Program Files\\\\nodejs\\\\npm.cmd'' run dev\")"
-    ]
+    "allow": []
   }
 }
